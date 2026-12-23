@@ -6,7 +6,7 @@ def radius_obitaemoi_zone(svetimost_star):
     distance_meters=x(svetimost_star,SVET_SUN)*AU_METERS
     return distance_meters
 au=radius_obitaemoi_zone(svetimost_star)
-meters=radius_obitaemoi_zone(svetimost_star)*AU_METERS
+meters=radius_obitaemoi_zone(svetimost_star)
 print("Средний радиус обитаемой зоны:", round(au, 5), "а.е.")
 print("Средний радиус обитаемой зоны в метрах:", meters, "м")
 if __name__ == "__main__":
