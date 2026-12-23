@@ -9,3 +9,5 @@ au=radius_obitaemoi_zone(svetimost_star)
 meters=radius_obitaemoi_zone(svetimost_star)*AU_METERS
 print("Средний радиус обитаемой зоны:", round(au, 5), "а.е.")
 print("Средний радиус обитаемой зоны в метрах:", meters, "м")
+if __name__ == "__main__":
+    radius_obitaemoi_zone(svetimost_star)

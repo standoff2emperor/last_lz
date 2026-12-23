@@ -6,5 +6,5 @@ def pyramid(s1,s2,h):
     return (h*(s1+s2+x(s1,s2)))/3
 result=pyramid(s1,s2,h)
 print("Обьем усеченной пирамиды:",result)
-
-    
+if __name__ == "__main__":
+    pyramid(s1,s2,h)
